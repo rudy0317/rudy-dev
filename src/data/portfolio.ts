@@ -189,7 +189,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Built web-based dashboard connecting OLT/Router status APIs with real-time operational UI.",
         "Configured Docker containers and automated server deployment for internal tools."
       ],
-      tech: ["Laravel", "React", "Docker", "REST API", "TailwindCSS"]
+      tech: ["Laravel", "React", "Docker", "REST API", "TailwindCSS"],
+      images: ["assets/Telkom Akses/Full Stack/IT Programmer.jpeg"]
     },
     {
       title: "Enterprise Home Lab Network Infrastructure",
