@@ -97,7 +97,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     linkedin: "https://www.linkedin.com/in/rudyyy",
     credly: "https://www.credly.com/users/rudy-network",
     photo: fotoDiriImg,
-    summary: "I am Rudy, a Fullstack Developer and Infrastructure-Aware Engineer combining software development expertise with hands-on field network engineering. Operational experience spans FTTH access network maintenance (ODP/ODC/FTM), 600-core PLN fiber optic fusion splicing, and enterprise MikroTik RouterOS routing. At Telkom Akses and across various infrastructure initiatives, this deep network domain knowledge is leveraged to architect robust, high-performance web applications (Laravel, React, CodeIgniter) seamlessly integrated with core infrastructure."
+    summary: "Rudy — Fullstack Developer & Network Operation Engineer bridging Laravel, React, and Docker systems with hands-on FTTH optical distribution, MikroTik routing, and 600-core fiber infrastructure."
   },
   stats: [
     { value: "3.79", label: "GPA at UNISKA MAB (Sem 1-7)" },
@@ -126,7 +126,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Develop and maintain fullstack web applications for operational & infrastructure monitoring.",
         "Handle server deployment, environment configuration, and infrastructure management.",
         "Bridge FTTH network systems & routing architectures with web-based internal tools.",
-        "Ensure application performance, high stability, and seamless system integration."
+        "Completed full system handover in Oct 2026 during transition into Biznet network operations."
       ],
       images: ["assets/Telkom Akses/Full Stack/IT Programmer.jpeg"]
     },
@@ -221,7 +221,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
   groupedCertifications: [
     {
       category: "Cisco Networking Academy",
-      color: "var(--accent-cyan)",
+      color: "var(--accent-indigo)",
       certs: [
         { name: "CCNA - Enterprise Networking & Security", pdf: "assets/CCNA/CCNA-_Enterprise_Networking-_Security-_and_Automation_certificate_rudy2310010148-gmail-com_45135a13-4536-4d12-9e51-85cd76c021bc.png" },
         { name: "CCNA - Introduction to Networks", pdf: "assets/CCNA/CCNA-_Introduction_to_Networks_certificate_rudy2310010148-gmail-com_11ede699-5583-4031-b7b7-80dd898c1515.png" },
@@ -246,7 +246,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       category: "IBM Credly Certifications",
-      color: "var(--accent-amber)",
+      color: "var(--accent-silver)",
       certs: [
         { name: "Code Generation & Optimization Using IBM", pdf: "assets/IBM/Credly Code Generation and Optimization Using IBM.png" },
         { name: "Data Classification & Security", pdf: "assets/IBM/Data Classification .png" }
@@ -254,7 +254,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     },
     {
       category: "Academic & University",
-      color: "var(--accent-cyan)",
+      color: "var(--accent-indigo)",
       certs: [
         { name: "Web Development Practicum 2", pdf: "assets/Praktikum Kampus/Praktikum Pemrograman Web 2.png" },
         { name: "Data Science Certificate", pdf: "assets/Praktikum Kampus/Data Science.png" },

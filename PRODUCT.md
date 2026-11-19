@@ -2,20 +2,20 @@
 
 ## Identity
 - **Name:** Rudy Portfolio
-- **Domain:** Personal Engineer & Fullstack Portfolio
+- **Domain:** Personal Fullstack Developer & Network Operation Engineer Portfolio
 - **Mode:** Experience / Persuade
 
 ## Audience & Purpose
-- **Audience:** Tech recruiters, hiring managers, engineering leads, clients in telecom & software.
-- **Purpose:** Showcase Rudy's dual background in Fullstack Web Development (Laravel, React, DevOps) and FTTH Telecom / Network Engineering (MikroTik, OLT, Fiber Splicing).
+- **Audience:** Tech recruiters, hiring managers, engineering leads, and clients in telecom & software engineering.
+- **Purpose:** Showcase Rudy's dual career bridging Fullstack Web Development (Laravel, React, Docker, DevOps) and Field Telecom / Network Operations (Biznet Distribution & Access, Telkom Akses, FTTH ODP/ODC/FTM, 600-core PLN splicing, MikroTik RouterOS).
 
 ## Core Capabilities & Features
-- Cyberpunk tactical developer HUD aesthetic (dark mode, glassmorphism, cyan/emerald glow accents).
-- Interactive Framer Motion animations (card entry, project filter tabs, photo zoom).
-- High-res project evidence lightbox (MikroTik configs, 600-core PLN fiber splicing, campus cabling).
-- Direct access to verified PDF certifications (Cisco CCNA/Basics/Security, Telkom Akses, IBM).
-- Automated GitHub Actions deployment to GitHub Pages (`/rudy-dev/`).
+- Ethereal editorial storytelling architecture across 6 vertical `min-h-[100dvh]` chapters with natural scroll and `IntersectionObserver`-synced chapter rail + Fluid Island navbar.
+- Mouse-reactive layered orbital parallax hero (`OrbitalParallaxStage`) with `prefers-reduced-motion` compliance.
+- Interactive project & experience selectors with multi-photo field evidence galleries (`1 / 2` switcher + accessible keyboard/ARIA Double-Bezel lightbox).
+- Categorized verified certification showcase (`.png` certificates for Cisco CCNA, Telkom Akses, IBM Credly, Academic) + direct Credly profile verification.
+- Recruiter-ready contact chapter with 1-click Copy Email, `mailto:`, LinkedIn, GitHub, Credly, and phone details.
 
 ## Tech Stack
-- Frontend: React 19, TypeScript, Vite, Framer Motion, Lucide React
-- Deployment: GitHub Pages, GitHub Actions (`.github/workflows/deploy.yml`)
+- Frontend: React 19, TypeScript, Vite 8, Framer Motion 13, bespoke CSS custom properties, inline thin SVG iconography (`strokeWidth="1.25"`).
+- Deployment: GitHub Pages (`gh-pages`, base `/rudy-dev/`).
