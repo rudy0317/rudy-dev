@@ -26,6 +26,7 @@ export interface PortfolioData {
     email: string;
     github: string;
     linkedin: string;
+    credly: string;
     photo: string;
     summary: string;
   };
@@ -94,20 +95,32 @@ export const PORTFOLIO_DATA: PortfolioData = {
     email: "rudy2310010148@gmail.com",
     github: "https://github.com/rudy0317",
     linkedin: "https://www.linkedin.com/in/rudyyy",
+    credly: "https://www.credly.com/users/rudy-network",
     photo: fotoDiriImg,
     summary: "I am Rudy, a Fullstack Developer and Infrastructure-Aware Engineer combining software development expertise with hands-on field network engineering. Operational experience spans FTTH access network maintenance (ODP/ODC/FTM), 600-core PLN fiber optic fusion splicing, and enterprise MikroTik RouterOS routing. At Telkom Akses and across various infrastructure initiatives, this deep network domain knowledge is leveraged to architect robust, high-performance web applications (Laravel, React, CodeIgniter) seamlessly integrated with core infrastructure."
   },
   stats: [
-    { value: "3.80", label: "GPA at UNISKA MAB (Sem 1-5)" },
+    { value: "3.79", label: "GPA at UNISKA MAB (Sem 1-7)" },
     { value: "5+ YRS", label: "Field & Dev Experience" },
     { value: ">99%", label: "SLA Network Recovery" },
     { value: "1000+", label: "Core FO Spliced (PLN & Outage)" }
   ],
   experience: [
     {
+      company: "PT Supra Primatama Nusantara (Biznet)",
+      role: "Network Operation Engineer (Distribution & Access)",
+      period: "Sep 2026 - Present",
+      location: "Banjarmasin, South Kalimantan",
+      points: [
+        "Handle end-to-end installation across optical distribution and access network segments.",
+        "Execute field troubleshooting and fault isolation for distribution and access link degradations.",
+        "Perform preventive and corrective maintenance to keep optical distribution and access stability."
+      ]
+    },
+    {
       company: "Telkom Akses",
       role: "Web Developer / Fullstack & DevOps",
-      period: "May 2026 - Present",
+      period: "May 2026 - Oct 2026",
       location: "Banjarmasin, South Kalimantan",
       points: [
         "Develop and maintain fullstack web applications for operational & infrastructure monitoring.",
@@ -261,7 +274,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       institution: "Universitas Islam Kalimantan Selatan (UNISKA MAB)",
       degree: "Informatics Engineering",
       period: "Expected 2027",
-      detail: "GPA: 3.8 / 4.0 (Semester 1-5)"
+      detail: "GPA: 3.79 / 4.0 (Semester 1-7)"
     },
     {
       institution: "SMKN 1 Banjarmasin",
