@@ -1,4 +1,18 @@
-node_modules
-dist
+# Dependencies & build output
+node_modules/
+dist/
+public/assets/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS junk
 .DS_Store
+Thumbs.db
 *.local
+.history/
+*_Zone.Identifier
+*.Identifier
+*.log

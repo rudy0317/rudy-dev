@@ -4,6 +4,7 @@
   "description": "[![Live Demo](https://img.shields.io/badge/Live_Portfolio-00F3FF?style=for-the-badge&logo=github&logoColor=black)](https://rudy0317.github.io/rudy-dev/) [![Stack](https://img.shields.io/badge/Stack-Laravel_%7C_React_%7C_Docker_%7C_FTTH_%7C_MikroTik-00FF9D?style=for-the-badge)](#-tech-stack)",
   "main": "index.js",
   "scripts": {
+    "predev": "npm run prebuild",
     "dev": "vite",
     "prebuild": "node -e \"const fs=require('fs'),path=require('path');function copyDir(s,t){if(!fs.existsSync(t))fs.mkdirSync(t,{recursive:true});fs.readdirSync(s).forEach(f=>{const cs=path.join(s,f),ct=path.join(t,f);fs.lstatSync(cs).isDirectory()?copyDir(cs,ct):fs.copyFileSync(cs,ct);});}copyDir('assets','public/assets');\"",
     "build": "npm run prebuild && tsc && vite build",
