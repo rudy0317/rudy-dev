@@ -68,7 +68,7 @@ export interface PortfolioData {
   };
 }
 
-import fotoDiriImg from '../../assets/FotoDiri.jpg';
+import { FOTO_CUTOUT_DATA_URI } from './fotoCutout';
 
 export const PORTFOLIO_DATA: PortfolioData = {
   labels: {
@@ -96,11 +96,11 @@ export const PORTFOLIO_DATA: PortfolioData = {
     github: "https://github.com/rudy0317",
     linkedin: "https://www.linkedin.com/in/rudyyy",
     credly: "https://www.credly.com/users/rudy-network",
-    photo: fotoDiriImg,
-    summary: "Rudy — Fullstack Developer & Network Operation Engineer bridging Laravel, React, and Docker systems with hands-on FTTH optical distribution, MikroTik routing, and 600-core fiber infrastructure."
+    photo: FOTO_CUTOUT_DATA_URI,
+    summary: "Network Operation Engineer & Fullstack Developer with 5+ years of hands-on experience in ISP/FTTH infrastructure, MikroTik & Ruijie networking, Linux/Docker deployments, and Laravel + React operational systems."
   },
   stats: [
-    { value: "3.79", label: "GPA at UNISKA MAB (Sem 1-7)" },
+    { value: "3.79", label: "GPA at UNISKA MAB (Sem 1-6)" },
     { value: "5+ YRS", label: "Field & Dev Experience" },
     { value: ">99%", label: "SLA Network Recovery" },
     { value: "1000+", label: "Core FO Spliced (PLN & Outage)" }
@@ -112,21 +112,21 @@ export const PORTFOLIO_DATA: PortfolioData = {
       period: "Sep 2026 - Present",
       location: "Banjarmasin, South Kalimantan",
       points: [
-        "Handle end-to-end installation across optical distribution and access network segments.",
-        "Execute field troubleshooting and fault isolation for distribution and access link degradations.",
-        "Perform preventive and corrective maintenance to keep optical distribution and access stability."
+        "Monitor and maintain daily network infrastructure operations to ensure stable connectivity, high availability, and rapid incident response.",
+        "Perform technical troubleshooting, fault isolation, and root-cause analysis on distribution and access network disruptions.",
+        "Maintain updated network topology documentation, perform QoS and bandwidth analysis (Wireshark, iPerf3, GNS3), and coordinate escalations with field and core teams."
       ]
     },
     {
-      company: "Telkom Akses",
-      role: "Web Developer / Fullstack & DevOps",
+      company: "PT Telkom Akses",
+      role: "Full Stack Engineer & DevOps",
       period: "May 2026 - Oct 2026",
       location: "Banjarmasin, South Kalimantan",
       points: [
-        "Develop and maintain fullstack web applications for operational & infrastructure monitoring.",
-        "Handle server deployment, environment configuration, and infrastructure management.",
-        "Bridge FTTH network systems & routing architectures with web-based internal tools.",
-        "Completed full system handover in Oct 2026 during transition into Biznet network operations."
+        "Containerized application environments using Docker & Docker Compose, configured Nginx reverse proxies, and managed Linux server deployments.",
+        "Built automated Python scraping scripts and data pipelines feeding operational network data into central API endpoints for real-time monitoring.",
+        "Architected internal web platforms using React and Laravel (RESTful APIs) with JWT/Sanctum authentication, RBAC, and SQL query optimization.",
+        "Mentored polytechnic interns on QA testing, structured bug reporting, and GitHub collaborative workflows."
       ],
       images: ["assets/Telkom Akses/Full Stack/IT Programmer.jpeg"]
     },
@@ -136,10 +136,9 @@ export const PORTFOLIO_DATA: PortfolioData = {
       period: "Jan 2023 - Apr 2026",
       location: "Banjarmasin, South Kalimantan",
       points: [
-        "Troubleshoot FTTH issues from customer side to optical network (ODP-ODC-FTM).",
-        "Verify service status via OLT (ONT status, LOS/LOF, VLAN binding).",
-        "Perform fault isolation prior to escalation to minimize downtime.",
-        "Handle outage recovery and consistently maintain SLA >99%."
+        "Executed deep-dive technical diagnostics, fault isolation, and root-cause analysis across ODP-ODC-FTM optical paths, consistently maintaining 99%+ SLA compliance.",
+        "Managed OLT service profile configurations (ONT status, LOS/LOF, VLAN binding) and system recovery logic for continuous availability.",
+        "Streamlined operational workflows and technical escalation paths across field teams to accelerate incident resolution."
       ],
       images: ["assets/Upaya Teknik/Evidance.jpeg"]
     },
@@ -149,9 +148,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
       period: "Apr 2021 - Dec 2022",
       location: "Banjarmasin, South Kalimantan",
       points: [
-        "Supported rapid network recovery during major mass outages.",
-        "Cross-checked field data with FTTH optical topology maps.",
-        "Collaborated with operations team to uphold strict network quality standards."
+        "Audited and verified actual network topology data in the field to ensure documentation accuracy and accelerate service recovery during major outages.",
+        "Collaborated with operations teams to uphold strict FTTH access network quality standards."
       ],
       images: ["assets/Upaya Teknik/QE.jpeg"]
     },
@@ -264,23 +262,23 @@ export const PORTFOLIO_DATA: PortfolioData = {
     }
   ],
   skills: {
-    webDev: ["Laravel", "React.js", "TypeScript", "CodeIgniter", "Python", "REST API", "TailwindCSS", "HTML5/CSS3"],
-    devops: ["Docker", "Linux Server Admin", "Git / GitHub", "Nginx", "CI/CD (Learning)", "System Deployment"],
-    networking: ["TCP/IP", "VLAN", "Routing & Switching", "MikroTik RouterOS", "PPPoE", "Queue Tree / PCQ"],
-    ftth: ["OLT (ZTE/Huawei)", "ONT Config", "ODP / ODC / FTM", "OTDR Splicing", "Fault Isolation", "SLA Assurance"]
+    webDev: ["Laravel", "React.js", "TypeScript", "Python (Automation)", "RESTful APIs", "TailwindCSS", "HTML5/CSS3", "Bootstrap"],
+    devops: ["Docker & Compose", "Linux Server Admin", "Nginx", "MySQL", "PostgreSQL", "Git / GitHub", "Postman"],
+    networking: ["MikroTik RouterOS", "Ruijie Cloud", "Cisco IOS (CCNA)", "VLAN / Routing", "PPPoE / QoS", "Wireshark / iPerf3 / GNS3"],
+    ftth: ["OLT (ZTE/Huawei)", "ONT Config", "ODP / ODC / FTM", "OTDR & 600-Core Splicing", "Fault Isolation", "SLA Assurance"]
   },
   education: [
     {
-      institution: "Universitas Islam Kalimantan Selatan (UNISKA MAB)",
-      degree: "Informatics Engineering",
+      institution: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari (UNISKA MAB)",
+      degree: "Bachelor of Informatics Engineering (S1 Teknik Informatika)",
       period: "Expected 2027",
-      detail: "GPA: 3.79 / 4.0 (Semester 1-7)"
+      detail: "GPA: 3.79 / 4.00 (Semester 1–6)"
     },
     {
       institution: "SMKN 1 Banjarmasin",
       degree: "Computer & Network Engineering (TKJ)",
       period: "2018 - 2021",
-      detail: "Final Score: 84.50"
+      detail: "Final Grade: 84.50"
     }
   ]
 };
