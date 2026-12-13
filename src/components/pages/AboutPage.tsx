@@ -311,7 +311,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                                 onClick={(e) => {
                                   e.stopPropagation();
                                   onOpenLightbox({
-                                    images: activeExp.images!,
+                                    images: activeExp.images!.map(resolveAsset),
                                     index: 0,
                                     title: `${activeExp.role} — ${activeExp.company}`,
                                   });

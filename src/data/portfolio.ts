@@ -115,6 +115,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Monitor and maintain daily network infrastructure operations to ensure stable connectivity, high availability, and rapid incident response.",
         "Perform technical troubleshooting, fault isolation, and root-cause analysis on distribution and access network disruptions.",
         "Maintain updated network topology documentation, perform QoS and bandwidth analysis (Wireshark, iPerf3, GNS3), and coordinate escalations with field and core teams."
+      ],
+      images: [
+        "assets/Biznet/Troubleshooting Connection Slow.jpeg",
+        "assets/Biznet/Troubleshooting Wireshark.jpeg"
       ]
     },
     {
@@ -140,7 +144,10 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Managed OLT service profile configurations (ONT status, LOS/LOF, VLAN binding) and system recovery logic for continuous availability.",
         "Streamlined operational workflows and technical escalation paths across field teams to accelerate incident resolution."
       ],
-      images: ["assets/Upaya Teknik/Evidance.jpeg"]
+      images: [
+        "assets/Upaya Teknik/IOAN/Evidance.jpeg",
+        "assets/Upaya Teknik/IOAN/Troubleshooting-Evidence.jpeg"
+      ]
     },
     {
       company: "PT Upaya Tehnik",
@@ -151,7 +158,11 @@ export const PORTFOLIO_DATA: PortfolioData = {
         "Audited and verified actual network topology data in the field to ensure documentation accuracy and accelerate service recovery during major outages.",
         "Collaborated with operations teams to uphold strict FTTH access network quality standards."
       ],
-      images: ["assets/Upaya Teknik/QE.jpeg"]
+      images: [
+        "assets/Upaya Teknik/Quality Engineer/QE.jpeg",
+        "assets/Upaya Teknik/Quality Engineer/Quality Engineer.jpeg",
+        "assets/Upaya Teknik/Quality Engineer/Gangguan Massal.jpeg"
+      ]
     },
     {
       company: "PT Upaya Tehnik",
